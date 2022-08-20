@@ -35,3 +35,4 @@ When you start working on the ticket you need:
 <img width="760" alt="image" src="https://user-images.githubusercontent.com/7360925/185738389-2ee2e4d9-de8d-4045-93e2-bc331ecb6cf6.png">
 
 * ### After the ticket will receive at least 2 approvals, ticket should go to the `testing` column in Trello.
+* ### When testing is completed, ticket should go to the `Completed` column.

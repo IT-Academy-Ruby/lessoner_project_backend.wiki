@@ -1,0 +1,25 @@
+When you want to push project on heroku:
+
+* ###  Install Heroku CLI on your local computer.
+_How to install Heroku CLI: https://devcenter.heroku.com/articles/heroku-cli#install-the-heroku-cli_
+
+_Check your version:_ $ heroku --version
+
+* ### Login in heroku account's:
+_In browser:_ $ heroku login
+
+_In command line:_ $ heroku login --interactive
+
+* ### Check remote connection:
+$ git remote -v
+
+_You should see:_
+
+![git_remote](https://user-images.githubusercontent.com/110627917/185913749-1ff10b78-6440-485d-8308-bfa36d13d8a4.png)
+
+* ### Deploy to Heroku
+_After the branch is approved push to heroku:_
+
+_If all branches are merge:_ $ git push heroku main
+
+_Push changes in your branch:_ $ git push -f heroku _your-branch-name_:main

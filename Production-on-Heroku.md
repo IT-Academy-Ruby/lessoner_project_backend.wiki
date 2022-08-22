@@ -13,11 +13,16 @@ _In browser:_ $ heroku login
 _In command line:_ $ heroku login --interactive
 
 * ### Check remote connection:
+
 $ git remote -v
 
 _You should see:_
 
 ![git_remote](https://user-images.githubusercontent.com/110627917/185913749-1ff10b78-6440-485d-8308-bfa36d13d8a4.png)
+
+_If you didn't see heroku remote:_
+
+$ heroku git:remote -a lessoner
 
 * ### Deploy to Heroku
 _After the branch is approved push to heroku:_

@@ -25,7 +25,11 @@ _If you didn't see heroku remote:_
 $ heroku git:remote -a lessoner
 
 * ### Deploy to Heroku
-_After the branch is approved push to heroku:_
+
+_Before pushing you should sync changes from remote development branch:_ $ git pull heroku main
+
+
+_After that you can push changes to heroku:_
 
 _If all branches are merge:_ $ git push heroku main
 

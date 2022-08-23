@@ -26,7 +26,7 @@ $ heroku git:remote -a lessoner
 
 * ### Deploy to Heroku
 
-_Before pushing you should sync changes from remote development branch:_ $ git pull heroku main
+_Before pushing you should sync changes from remote heroku branch:_ $ git pull heroku main
 
 
 _After that you can push changes to heroku:_

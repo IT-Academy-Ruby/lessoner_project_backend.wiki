@@ -29,4 +29,3 @@ _After the branch is approved push to heroku:_
 
 _If all branches are merge:_ $ git push heroku main
 
-_Push changes in your branch:_ $ git push -f heroku _your-branch-name_:main

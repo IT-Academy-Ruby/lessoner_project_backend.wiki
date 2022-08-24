@@ -33,6 +33,6 @@ _After that you can push changes to heroku:_
 
 _If all branches are merge:_ $ git push heroku main
 
-_Or, if we don't care about missing commits, we can use:_ $ git push -f heroku main
+_Or, if we don't care about missing commits, we can use:_ `git push -f heroku main`
 
-_You also can migrate your database , if you have database changes in app:_ $heroku run rake:db migrate
+_You also can migrate your database , if you have database changes in app:_ `heroku run rake:db migrate`

@@ -2,4 +2,4 @@ Working Agreement - https://github.com/IT-Academy-Ruby/lessoner_project/wiki/Wor
 
 Figma layout - https://www.figma.com/file/LW1yxWW9HZGD0xm9qHdUzp/Lessoner-template?node-id=0%3A1
 
-Deployemnt to production - https://github.com/IT-Academy-Ruby/lessoner_project/wiki/Production-on-Heroku
+Deployment to production - https://github.com/IT-Academy-Ruby/lessoner_project/wiki/Production-on-Heroku

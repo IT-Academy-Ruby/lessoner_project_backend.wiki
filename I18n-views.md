@@ -1,2 +1,2 @@
-[https://guides.rubyonrails.org/i18n.html](https://guides.rubyonrails.org/i18n.html)
-http://rusrails.ru/i18n
+_English: https://guides.rubyonrails.org/i18n.html
+_Russian: http://rusrails.ru/i18n

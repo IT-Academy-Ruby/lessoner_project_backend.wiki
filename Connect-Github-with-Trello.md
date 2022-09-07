@@ -5,7 +5,7 @@
 
 ## When you add files for a commit, all you will need to do is specify this ticket number with a grid sign in the comment name:
 *  _git add ._
-*  _git commit -m "Add this commit to Trello card #55"_
+*  _git commit -m "[#55] Commit name"_
 * _git push_
 
 ## If you wrote the ticket number correctly, the card will automatically move to the review column when you create the pool request. When the pool request is approved by 4 people and the branch is merged with the development branch, the ticket will automatically move to the testing column.

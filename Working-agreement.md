@@ -8,7 +8,7 @@ When you start working on the ticket you need:
 
 <img width="1239" alt="image" src="https://user-images.githubusercontent.com/7360925/185737484-c5d5f083-d132-43b5-a2df-96bd99ad04f9.png">
 
-* ### When you add files for a commit, all you will need to do is specify this ticket number with a grid sign in the comment name `git commit -m "[#55]_ Commit name"`:
+* ### When you add files for a commit, all you will need to do is specify this ticket number with a grid sign in the comment name `git commit -m "[#55] Commit name"`:
 
 ![2022-09-06_16-33-05](https://user-images.githubusercontent.com/110627917/188645289-581d4b5d-292b-4b35-8ace-10faf3c0d268.png)
 
